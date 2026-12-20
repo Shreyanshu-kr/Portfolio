@@ -1,80 +1,53 @@
-# Shreyanshu Kumar | Portfolio
+# Shreyanshu Kumar — Personal Portfolio
 
-My personal portfolio showcasing my projects, technical skills, education, and achievements as a Computer Science & Engineering student at Graphic Era Hill University and an aspiring full-stack developer.
+A premium, responsive personal portfolio built with semantic HTML, modern CSS, and vanilla JavaScript. It deploys as a static website through GitHub Pages at [shreyanshu.tech](https://shreyanshu.tech/).
 
-Built with HTML, CSS, and vanilla JavaScript, with a warm latte, cream, and burgundy theme.
+## Experience
+- Editorial-inspired dark and light themes with persistent user preference.
+- Responsive navigation, keyboard support, and skip-to-content link.
+- Project showcases for PR-Sentinel, Smart Retail Analytics, Swift Talk, C++ Compiler Visualizer, and SheCan Foundation.
+- Career-focused profile, technical toolkit, education, internship, and leadership timeline.
+- Downloadable résumé, contact form, social links, Open Graph metadata, canonical URL, and Person structured data.
+- Optional Three.js hero accent, dynamically imported as progressive enhancement.
+- Reduced-motion support and responsive layouts.
 
-## Features
+## Stack
+HTML5, CSS3, vanilla JavaScript, optional Three.js, Google Fonts (Manrope and DM Mono), Formspree, and GitHub Pages.
 
-- Responsive layout with mobile navigation.
-- Animated particle background, typing effect, scroll reveals, and counters.
-- Featured projects with source code and demo links where available.
-- Dedicated sections for skills, background, achievements, and experience.
-- Downloadable PDF resume.
-- Contact form with client-side validation and Formspree integration.
-
-## Tech Stack
-
-| Technology | Purpose |
-| --- | --- |
-| HTML5 | Page structure and content |
-| CSS3 | Styling, responsive layouts, and animations |
-| JavaScript | Interactive behavior and canvas effects |
-| Phosphor Icons | Interface and social icons |
-| Google Fonts | DM Sans and DM Mono typography |
-| Formspree | Contact form submissions |
-
-## Featured Projects
-
-- **[Swift Talk](https://github.com/Shreyanshu-kr/swift-talk)** - Real-time chat application.
-- **[C++ Compiler Visualizer](https://github.com/Shreyanshu-kr/cpp-compiler-visualizer)** - Interactive educational tool that visualizes the six core phases of compilation.
-- **[SheCan Foundation](https://github.com/Shreyanshu-kr/Shecanfoundation_webpage)** - Responsive NGO website supporting youth and women empowerment.
-
-## Run Locally
-
-Clone the repository:
+## Run locally
+No build step is required.
 
 ```bash
 git clone https://github.com/Shreyanshu-kr/Portfolio.git
 cd Portfolio
-```
-
-Open `index.html` in your browser. No build step or package installation is required.
-
-Alternatively, if Python is installed, serve the folder locally:
-
-```bash
 python -m http.server 8000
 ```
 
-Then visit <http://localhost:8000>.
+Open http://localhost:8000.
 
-An internet connection is needed to load Google Fonts and Phosphor Icons and to submit the contact form.
-
-## Project Structure
-
+## Project structure
 ```text
 Portfolio/
-|-- index.html       # Portfolio content and sections
-|-- style.css        # Theme, layout, and responsive styles
-|-- script.js        # Animations, navigation, and form behavior
-|-- assets/
-|   `-- photo.png
-|-- image.jpg
-|-- Resume/
-|   `-- Shreyanshu_Resume (3).pdf
-`-- README.md
+├── index.html
+├── style.css
+├── script.js
+├── assets/photo.png
+├── Resume/Shreyanshu_Resume (3).pdf
+├── robots.txt
+├── sitemap.xml
+└── README.md
 ```
 
-## Customization
-
-- Edit `index.html` to update the biography, project cards, social links, and experience.
-- Adjust the theme and layout in `style.css`. Canvas particle colors are defined separately in `script.js`.
-- Replace the resume PDF and update its links in `index.html` if the filename changes.
-- To reuse the contact form for another portfolio, replace its Formspree `action` URL in `index.html` with your own endpoint.
+## Before publishing
+- Confirm the résumé PDF is the latest approved version.
+- Verify project descriptions, links, internship dates, and public metrics.
+- Test the Formspree endpoint with a real submission.
+- Run Lighthouse on mobile and desktop; validate keyboard navigation and reduced-motion behavior.
+- Confirm GitHub Pages custom-domain settings and HTTPS after deployment.
 
 ## Connect
-
-- [GitHub](https://github.com/Shreyanshu-kr)
-- [LinkedIn](https://www.linkedin.com/in/shreyanshu-kr/)
-- [LeetCode](https://leetcode.com/u/shreyanshukr/)
+- Website: https://shreyanshu.tech/
+- GitHub: https://github.com/Shreyanshu-kr
+- LinkedIn: https://www.linkedin.com/in/shreyanshu-kr/
+- LeetCode: https://leetcode.com/u/shreyanshukr/
+- Email: shreyanshukumar23@gmail.com
